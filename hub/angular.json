@@ -32,6 +32,11 @@
                   "*.html",
                   "**/*_files/**"
                 ]
+              },
+              {
+                "glob": "**/*.html",
+                "input": "public/legal",
+                "output": "legal"
               }
             ],
             "styles": [
