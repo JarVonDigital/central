@@ -34,9 +34,11 @@
                 ]
               },
               {
-                "glob": "**/*.html",
-                "input": "public/legal",
-                "output": "legal"
+                "glob": "*/**/*.html",
+                "input": "public",
+                "ignore": [
+                  "**/*_files/**"
+                ]
               }
             ],
             "styles": [
